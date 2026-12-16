@@ -22,8 +22,9 @@ export function Header() {
       onKeyDown={(event) => {
         if (event.key === 'Escape') setOpen(false)
       }}
+      suppressHydrationWarning={true}
     >
-      <div className="grid h-20 grid-cols-[auto_1fr] lg:grid-cols-4">
+      <div className="grid h-20 grid-cols-[auto_1fr] lg:grid-cols-4" suppressHydrationWarning={true}>
         <div className="flex items-center px-6 lg:border-r lg:px-8">
           <Link
             href="/"

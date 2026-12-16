@@ -3,9 +3,9 @@ import { footerNav, site } from '@/lib/site'
 
 export function Footer() {
   return (
-    <footer className="bg-background">
-      <div className="overflow-hidden">
-        <div className="-mb-px -mr-px grid md:grid-cols-2 lg:grid-cols-4">
+    <footer className="bg-background" suppressHydrationWarning={true}>
+      <div className="overflow-hidden" suppressHydrationWarning={true}>
+        <div className="-mb-px -mr-px grid md:grid-cols-2 lg:grid-cols-4" suppressHydrationWarning={true}>
           <div className="flex flex-col gap-6 border-b border-r p-6 lg:p-8">
             <p className="display text-2xl">{site.name}</p>
             <p className="max-w-xs text-pretty leading-relaxed text-muted-foreground">

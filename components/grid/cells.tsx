@@ -27,9 +27,10 @@ export function Cells({
   children: ReactNode
 }) {
   return (
-    <div className="overflow-hidden">
+    <div className="overflow-hidden" suppressHydrationWarning={true}>
       <Tag
         className={cn('-mb-px -mr-px grid', columnClasses[cols], className)}
+        suppressHydrationWarning={true}
       >
         {children}
       </Tag>
@@ -46,7 +47,7 @@ export function Cell({
   className?: string
   children: ReactNode
 }) {
-  return <Tag className={cn(cellClasses, className)}>{children}</Tag>
+  return <Tag className={cn(cellClasses, className)} suppressHydrationWarning={true}>{children}</Tag>
 }
 
 export function LinkCell({
@@ -59,7 +60,7 @@ export function LinkCell({
   children: ReactNode
 }) {
   return (
-    <Link href={href} className={cn('cell-link', cellClasses, className)}>
+    <Link href={href} className={cn('cell-link', cellClasses, className)} suppressHydrationWarning={true}>
       {children}
     </Link>
   )

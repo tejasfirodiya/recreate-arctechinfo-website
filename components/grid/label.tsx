@@ -16,6 +16,7 @@ export function Label({
     <Tag
       className={cn('label-mono flex items-center gap-3', className)}
       style={style}
+      suppressHydrationWarning={true}
     >
       <span aria-hidden="true" className="size-2 shrink-0 bg-mark" />
       {children}

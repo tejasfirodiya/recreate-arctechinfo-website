@@ -50,22 +50,26 @@ export default function RootLayout({
     <html
       lang="en"
       className={`${archivo.variable} ${jetbrainsMono.variable} bg-muted`}
+      suppressHydrationWarning={true}
     >
-      <body className="font-sans antialiased">
-        <a
-          href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-accent focus:px-4 focus:py-3 focus:font-semibold focus:text-accent-foreground"
-        >
-          Skip to main content
-        </a>
-        <div className="mx-auto flex min-h-dvh w-full max-w-[92rem] flex-col border-x bg-background">
-          <Header />
-          <main id="main-content" className="flex-1">
-            {children}
-          </main>
-          <Footer />
+      <body className="font-sans antialiased" suppressHydrationWarning={true}>
+        <div suppressHydrationWarning={true}>
+          <a
+            href="#main-content"
+            className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-accent focus:px-4 focus:py-3 focus:font-semibold focus:text-accent-foreground"
+            suppressHydrationWarning={true}
+          >
+            Skip to main content
+          </a>
+          <div className="mx-auto flex min-h-dvh w-full max-w-[92rem] flex-col border-x bg-background" suppressHydrationWarning={true}>
+            <Header />
+            <main id="main-content" className="flex-1" suppressHydrationWarning={true}>
+              {children}
+            </main>
+            <Footer />
+          </div>
+          {process.env.NODE_ENV === 'production' && <Analytics />}
         </div>
-        {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>
   )

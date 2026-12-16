@@ -44,29 +44,31 @@ export function Section({
         'border-b bg-background text-foreground',
         className,
       )}
+      suppressHydrationWarning={true}
     >
-      <div className="grid lg:grid-cols-4">
-        <div className="border-b px-6 py-5 lg:border-b-0 lg:border-r lg:p-8">
+      <div className="grid lg:grid-cols-4" suppressHydrationWarning={true}>
+        <div className="border-b px-6 py-5 lg:border-b-0 lg:border-r lg:p-8" suppressHydrationWarning={true}>
           <Label className="lg:sticky lg:top-28">{label}</Label>
         </div>
-        <div className="min-w-0 lg:col-span-3">
+        <div className="min-w-0 lg:col-span-3" suppressHydrationWarning={true}>
           {title && (
             <header
               className={cn(
                 'px-6 py-12 lg:px-8 lg:py-20',
                 hasChildren && 'border-b',
               )}
+              suppressHydrationWarning={true}
             >
               <h2 className="display max-w-4xl text-balance text-3xl md:text-5xl">
                 {title}
               </h2>
               {lede && (
-                <div className="mt-6 flex max-w-2xl flex-col gap-4 text-pretty text-lg leading-relaxed text-muted-foreground">
+                <div className="mt-6 flex max-w-2xl flex-col gap-4 text-pretty text-lg leading-relaxed text-muted-foreground" suppressHydrationWarning={true}>
                   {lede}
                 </div>
               )}
               {action && (
-                <div className="mt-8">
+                <div className="mt-8" suppressHydrationWarning={true}>
                   <ArrowLink href={action.href}>{action.label}</ArrowLink>
                 </div>
               )}
