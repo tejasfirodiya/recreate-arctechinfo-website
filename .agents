@@ -1,0 +1,42 @@
+# Project Context for AI Agents
+
+## Project Overview
+This is a Next.js 16 website for ArcTechInfo, built with React 19, TypeScript, and Tailwind CSS.
+
+## Key Technologies
+- Next.js 16.4.6 (App Router)
+- React 19
+- TypeScript 5.7.3
+- Tailwind CSS 4.3.3
+- shadcn/ui components
+- Base UI components
+- v0-cms for content management
+
+## Project Structure
+- `app/` - Next.js App Router pages and layouts
+- `components/` - Reusable React components (shadcn/ui and custom)
+- `lib/` - Utility functions and helpers
+- `public/` - Static assets
+
+## Build & Development
+- Package manager: npm (pnpm configured but npm used)
+- Build command: `npm run build`
+- Dev command: `npm run dev`
+- Start command: `npm start`
+
+## Important Notes
+- Uses Turbopack for faster builds
+- TypeScript validation is skipped during builds
+- Static site generation (SSG) for case studies
+- All pages are pre-rendered as static content
+
+## Component Guidelines
+- Use shadcn/ui components for UI elements
+- Follow existing component patterns in `components/`
+- Use Tailwind CSS for styling
+- Lucide React for icons
+- Maintain TypeScript type safety
+
+## CMS Integration
+- Uses v0-cms for content management
+- Configuration in `v0-cms.config.ts`
